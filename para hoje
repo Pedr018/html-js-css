@@ -1,0 +1,306 @@
+#No index é para colocar assim:
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Inicial</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background-color:rgb(255, 255, 255);
+      font-family: Arial, sans-serif;
+    }
+
+    /* ====== Lateral esquerda ====== */
+    .lateral-esquerda {
+      position: fixed;      /* fica fixa na tela */
+      top: 0;
+      left: 0;
+      width: 25%;           /* ocupa 25% da largura */
+      height: 100%;         /* ocupa toda a altura */
+      background-image: url("unnamed (2).jpg");
+      background-size: cover;     /* cobre todo o espaço */
+      background-position: center;
+      background-repeat: no-repeat;
+      box-shadow: 4px 0 10px rgba(0,0,0,0.3);
+    }
+
+    /* ====== Conteúdo principal ====== */
+    .conteudo-central {
+      margin-left: 25%;  /* empurra pra direita, pra não ficar por baixo da imagem */
+      width: 75%;
+      text-align: center;
+    }
+
+    .conteudo-central h1 {
+      font-size: 32px;
+      color: #222;
+      margin-bottom: 40px;
+    }
+
+    .conteudo-central a {
+      display: block;
+      width: 200px;
+      margin: 15px auto;
+      text-decoration: none;
+      color: white;
+      background-color: #333;
+      padding: 12px 20px;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    .conteudo-central a:hover {
+      background-color: #555;
+    }
+
+    footer {
+      margin-top: 50px;
+      color: #ec0f0f;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Lateral esquerda -->
+  <div class="lateral-esquerda"></div>
+
+  <!-- Conteúdo principal -->
+  <div class="conteudo-central">
+    <h1>Bem-vindo ao Catálogo</h1>
+    <a href="teclados.html">Teclados</a>
+    <a href="mouses.html">Mouses</a>
+    <a href="impressoras.html">Impressoras</a>
+
+    <footer>
+      <p>© <span id="ano"></span> - José Pedro</p>
+    </footer>
+  </div>
+
+  <script>
+    // Script para mostrar o ano automaticamente
+    document.getElementById("ano").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+
+#na página de teclado (nome do arquivo é teclados.html)
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teclados</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 30px;
+      flex: 1;
+    }
+
+    .produto {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      width: 250px;
+      padding: 15px;
+      text-align: center;
+    }
+
+    img {
+      width: 100%;
+      height: 180px;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      color: #333;
+    }
+
+    p {
+      color: #555;
+      font-size: 14px;
+    }
+
+    a.voltar {
+      display: inline-block;
+      margin: 20px auto;
+      background-color: #007bff;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    a.voltar:hover {
+      background-color: #0056b3;
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Teclados</h1>
+  </header>
+
+  <main>
+    <div class="produto">
+      <img src="images.jpg" alt="Teclado Redragon">
+      <h3>Redragon Kumara RGB</h3>
+      <p>Teclado mecânico com switches Outemu Blue, estrutura metálica e iluminação RGB.</p>
+    </div>
+
+    <div class="produto">
+      <img src="k120-gallery-01-new.jpg" alt="Teclado Logitech K120">
+      <h3>Logitech K120</h3>
+      <p>Teclado de membrana resistente, confortável e com design à prova de respingos.</p>
+    </div>
+  </main>
+
+  <center><a href="index.html" class="voltar">⬅ Voltar</a></center>
+
+  <footer>
+    <p>© <span id="ano"></span> - José Pedro</p>
+  </footer>
+
+  <script>
+    document.getElementById("ano").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+#na página de mouse (nome do arquivo é mouses.html)
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mouses</title>
+  <style>
+    body {font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 0; display: flex; flex-direction: column; min-height: 100vh;}
+    header {background-color: #222; color: white; text-align: center; padding: 20px;}
+    main {display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; padding: 30px; flex: 1;}
+    .produto {background-color: white; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); width: 250px; padding: 15px; text-align: center;}
+    img {width: 100%; height: 180px; object-fit: contain; margin-bottom: 10px;}
+    h3 {color: #333;}
+    p {color: #555; font-size: 14px;}
+    a.voltar {display: inline-block; margin: 20px auto; background-color: #007bff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;}
+    a.voltar:hover {background-color: #0056b3;}
+    footer {background-color: #222; color: white; text-align: center; padding: 15px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mouses</h1>
+  </header>
+
+  <main>
+    <div class="produto">
+      <img src="mouse.jpg" alt="Mouse Logitech G203">
+      <h3>Logitech G203</h3>
+      <p>Mouse gamer com sensor de 8000 DPI, 6 botões e iluminação RGB personalizável.</p>
+    </div>
+
+    <div class="produto">
+      <img src="Mouse loko.jpg" alt="Mouse Redragon Cobra">
+      <h3>Redragon Cobra M711</h3>
+      <p>Mouse óptico com sensor de alta precisão e iluminação RGB com 16,8 milhões de cores.</p>
+    </div>
+  </main>
+
+  <center><a href="index.html" class="voltar">⬅ Voltar</a></center>
+
+  <footer>
+    <p>© <span id="ano"></span> - José Pedro</p>
+  </footer>
+
+  <script>
+    document.getElementById("ano").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+#na página de impressora (nome do arquivo é Impressoras.html)
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impressoras</title>
+  <style>
+    body {font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 0; display: flex; flex-direction: column; min-height: 100vh;}
+    header {background-color: #222; color: white; text-align: center; padding: 20px;}
+    main {display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; padding: 30px; flex: 1;}
+    .produto {background-color: white; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); width: 250px; padding: 15px; text-align: center;}
+    img {width: 100%; height: 180px; object-fit: contain; margin-bottom: 10px;}
+    h3 {color: #333;}
+    p {color: #555; font-size: 14px;}
+    a.voltar {display: inline-block; margin: 20px auto; background-color: #007bff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;}
+    a.voltar:hover {background-color: #0056b3;}
+    footer {background-color: #222; color: white; text-align: center; padding: 15px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Impressoras</h1>
+  </header>
+
+  <main>
+    <div class="produto">
+      <img src="shopping.jpg" alt="Epson L3250">
+      <h3>Epson EcoTank L3250</h3>
+      <p>Impressora multifuncional com Wi-Fi, tanque de tinta e baixo custo de impressão.</p>
+    </div>
+
+    <div class="produto">
+      <img src="c05738151.jpg" alt="HP Ink Tank 416">
+      <h3>HP Ink Tank 416</h3>
+      <p>Impressora colorida multifuncional com tanque de tinta, conexão Wi-Fi e USB.</p>
+    </div>
+  </main>
+
+  <center><a href="index.html" class="voltar">⬅ Voltar</a></center>
+
+  <footer>
+    <p>© <span id="ano"></span> - José Pedro</p>
+  </footer>
+
+  <script>
+    document.getElementById("ano").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
